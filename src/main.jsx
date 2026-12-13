@@ -106,11 +106,8 @@ function Rsvp() {
     }
     form.elements.name.value = name;
     const attendance = form.elements.attendance.value;
-    const endpoint = import.meta.env.VITE_RSVP_URL;
-    if (!endpoint) {
-      setNotice('Приём ответов ещё не открыт. Ответ не отправлен.');
-      return;
-    }
+    const endpoint = import.meta.env.VITE_RSVP_URL ||
+      'https://script.google.com/macros/s/AKfycbwh2LIbKQXC2TauTolvBtru4v2GQ4A4rWJbZm0SeCs7mKCmNWH22qqdpNys8DoGzC64/exec';
     if (attempt.current?.name !== name || attempt.current?.attendance !== attendance) {
       attempt.current = { name, attendance, id: crypto.randomUUID() };
     }
