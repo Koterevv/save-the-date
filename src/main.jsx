@@ -73,9 +73,8 @@ function WeddingDate() {
         <a href={'https://calendar.google.com/calendar/render?' + new URLSearchParams({
           action: 'TEMPLATE', text: 'Свадьба Юлии и Никиты', dates: '20270528/20270529',
           location: 'Ryabina House, ул. Рябиновка, 1, д. Филипповское, Московская область'
-        })} target="_blank" rel="noreferrer">Google Календарь <Arrow /></a>
-        <a href={`${import.meta.env.BASE_URL}wedding.ics`}>Открыть в календаре iPhone</a>
-        <a href={`${import.meta.env.BASE_URL}wedding.ics`} download>Скачать для Outlook (.ics)</a>
+        })} target="_blank" rel="noreferrer">Добавить в Google Календарь <Arrow /></a>
+        <a href={`${import.meta.env.BASE_URL}wedding.ics`} download>Скачать событие (.ics)</a>
       </div>
     </details>
     <div className="cloth-edge" />
