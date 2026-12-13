@@ -52,6 +52,12 @@ function Cover() {
   </header>;
 }
 
+function Arrow({ chevron = false }) {
+  return <svg className="action-arrow" viewBox="0 0 16 16" aria-hidden="true">
+    <path d={chevron ? 'm3 6 5 5 5-5' : 'M3.5 12.5l9-9 M4.5 3.5h8v8'} />
+  </svg>;
+}
+
 function WeddingDate() {
   return <section className="date" aria-labelledby="date-label">
     <h2 className="eyebrow" id="date-label">Дата нашей свадьбы</h2>
@@ -61,13 +67,13 @@ function WeddingDate() {
       <img className="circle" src={art('circle.svg')} alt="" />
     </div>
     <details className="calendar-options"><summary className="calendar">
-      <img src={art('calendar.svg')} alt="" />Добавить в календарь
+      <img src={art('calendar.svg')} alt="" /><span>Добавить в календарь</span><Arrow chevron />
     </summary>
       <div className="calendar-links">
         <a href={'https://calendar.google.com/calendar/render?' + new URLSearchParams({
           action: 'TEMPLATE', text: 'Свадьба Юлии и Никиты', dates: '20270528/20270529',
           location: 'Ryabina House, ул. Рябиновка, 1, д. Филипповское, Московская область'
-        })} target="_blank" rel="noreferrer">Google Календарь ↗</a>
+        })} target="_blank" rel="noreferrer">Google Календарь <Arrow /></a>
         <a href={`${import.meta.env.BASE_URL}wedding.ics`} download>Apple / Outlook (.ics)</a>
       </div>
     </details>
@@ -82,7 +88,7 @@ function Venue() {
       <img src={art('house.svg')} alt="" />
       <div><h3>Ryabina House</h3><address>Чехов, Московская область<br />ул. Рябиновка, 1, д. Филипповское</address></div>
     </div>
-    <a className="map" href="https://yandex.ru/profile/23065675363?lang=ru" target="_blank" rel="noreferrer">Посмотреть на карте ↗</a>
+    <a className="map" href="https://yandex.ru/profile/23065675363?lang=ru" target="_blank" rel="noreferrer">Посмотреть на карте <Arrow /></a>
   </section>;
 }
 
