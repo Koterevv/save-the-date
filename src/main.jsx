@@ -21,10 +21,12 @@ function Cover() {
         </mask>
         <clipPath id="proposal-crop"><rect width="160" height="129" /></clipPath>
       </defs>
-      <text x="195" y="38" textAnchor="middle" className="save-date">SAVE THE DATE</text>
       <Art file="corner.png" x="-17" y="-17" width="211" height="70" transform="rotate(3.19 88 18)" />
-      <Art file="line-left.svg" x="84" y="33.5" width="19" height="1" />
-      <Art file="line-right.svg" x="287" y="33.5" width="19" height="1" />
+      <g className="save-date">
+        <rect x="84" y="33" width="19" height="1" shapeRendering="crispEdges" />
+        <text x="195" y="38" textAnchor="middle">SAVE THE DATE</text>
+        <rect x="287" y="33" width="19" height="1" shapeRendering="crispEdges" />
+      </g>
       <Art file="frame-outer.svg" x="19.16" y="65.24" width="197.18" height="236.87" />
       <Art file="frame-inner.svg" x="22.56" y="68.63" width="190.38" height="230.09" />
       <Art file="portrait.png" x="9.53" y="29.43" width="216.29" height="324.56" mask="url(#portrait-mask)" />
