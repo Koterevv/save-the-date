@@ -74,7 +74,7 @@ function WeddingDate() {
           action: 'TEMPLATE', text: 'Свадьба Юлии и Никиты', dates: '20270528/20270529',
           location: 'Ryabina House, ул. Рябиновка, 1, д. Филипповское, Московская область'
         })} target="_blank" rel="noreferrer">Добавить в Google Календарь <Arrow /></a>
-        <a href={`${import.meta.env.BASE_URL}wedding.ics`} download>Скачать событие (.ics)</a>
+        <a href="webcal://koterevv.github.io/save-the-date/wedding.ics">Подписаться в Apple Календаре</a>
       </div>
     </details>
     <div className="cloth-edge" />
