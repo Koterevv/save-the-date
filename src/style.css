@@ -34,7 +34,7 @@ header { min-height: 497px; }
 time { font-size: 54px; font-weight: 400; font-style: italic; }
 .rays { position: absolute; left: calc(50% - 135px); top: 19px; width: 44px; transform: rotate(-19.4deg); }
 .circle { position: absolute; left: calc(50% - 51px); top: 10.7px; width: 180px; }
-.calendar-options { margin: 0 auto; padding-top: 88px; width: min(215px, 90%); color: var(--wine); }
+.calendar-options { margin: 0 auto; padding-top: 88px; width: min(310px, calc(100% - 32px)); color: var(--wine); }
 .date .eyebrow { position: absolute; inset: 30px 0 auto; }
 .calendar {
   display: flex; justify-content: center; align-items: center; gap: 6px; min-height: 44px;
@@ -46,7 +46,7 @@ time { font-size: 54px; font-weight: 400; font-style: italic; }
 .action-arrow { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
 .calendar-options[open] .calendar .action-arrow { transform: rotate(180deg); }
 .calendar-links { display: grid; background: var(--paper); border-radius: 12px; margin-bottom: 8px; }
-.calendar-links a { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; color: inherit; font-weight: 600; text-decoration: none; }
+.calendar-links a { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 8px 16px; color: inherit; font-weight: 600; text-decoration: none; }
 .calendar-links a + a { border-top: 1px solid #651d3526; }
 .desktop-message { min-height: 100svh; display: grid; place-items: center; padding: 20px; font-size: 30px; }
 .cloth-edge {
