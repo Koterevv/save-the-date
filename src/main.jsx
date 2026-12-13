@@ -29,7 +29,7 @@ function Cover() {
       <Art file="frame-inner.svg" x="22.56" y="68.63" width="190.38" height="230.09" />
       <Art file="portrait.png" x="9.53" y="29.43" width="216.29" height="324.56" mask="url(#portrait-mask)" />
       <Art file="hearts.svg" x="220" y="68" width="37" height="26" transform="rotate(-28 238 81)" />
-      <Art file="names.png" x="220" y="94" width="155" height="108" style={{clipPath: 'polygon(12% 0, 100% 0, 100% 100%, 0 100%, 0 10%, 12% 10%) fill-box'}} />
+      <Art file="names.svg" x="220.78" y="92.82" width="155" height="108" />
       <rect x="206" y="256" width="161" height="132" fill="#f5f1e8" transform="rotate(9 286 322)" />
       <g transform="translate(184.92 225) rotate(8.88)" className="polaroid">
         <g clipPath="url(#proposal-crop)">
@@ -40,9 +40,9 @@ function Cover() {
       <Art file="tape.png" x="223" y="225" width="89" height="30" opacity=".6" />
       <Art file="heart.svg" x="334" y="210" width="18" height="19" transform="rotate(12 343 219)" />
       <Art file="brush.svg" x="13" y="325" width="150" height="41" transform="rotate(-16.28 88 345)" />
-      <Art file="marrying.png" x="20" y="315" width="138" height="67" style={{clipPath: 'polygon(18% 0, 100% 0, 100% 100%, 0 100%, 0 28%, 18% 28%) fill-box'}} />
+      <Art file="marrying.svg" x="19.9" y="315.14" width="138" height="67" />
       <Art file="little-heart.svg" x="-10.26" y="-9.11" width="20.52" height="18.22" transform="translate(30 321.8) rotate(22.12) scale(-1 1)" />
-      <Art file="may.png" x="75" y="382" width="241" height="24" />
+      <Art file="may.svg" x="74.79" y="382.09" width="241" height="24" />
     </svg>
     <div className="intro">
       <p>Мы очень хотим, чтобы в этот особенный для нас день рядом были наши любимые люди.</p>
@@ -130,7 +130,7 @@ function Rsvp() {
     }
   }
   return <section className="rsvp" aria-labelledby="rsvp-heading">
-    <h2 id="rsvp-heading"><img src={art('see-you.png')} alt="Увидимся?" /></h2>
+    <h2 id="rsvp-heading"><img src={art('see-you.svg')} alt="Увидимся?" /></h2>
     <p>Поделитесь своими предварительными планами</p>
     <form onSubmit={submit}>
       <input className="name" name="name" autoComplete="name" aria-label="ФИО — фамилия, имя и отчество" placeholder="ФИО" required maxLength={150} disabled={sending || submitted} onInput={e => e.currentTarget.setCustomValidity('')} />

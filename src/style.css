@@ -9,7 +9,7 @@
 * { box-sizing: border-box; }
 body, h1, h2, h3, p, fieldset { margin: 0; }
 body { min-width: 0; }
-main { width: min(100%, 390px); margin-inline: auto; text-align: center; }
+main { width: 100%; margin-inline: auto; text-align: center; }
 button, input { font: inherit; color: inherit; }
 button, a, input { -webkit-tap-highlight-color: transparent; }
 :focus-visible { outline: 2px solid var(--wine); outline-offset: 3px; }
