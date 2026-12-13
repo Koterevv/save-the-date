@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Save the Date//Wedding//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270528-wedding@koterevv.github.io
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Свадьба Юлии и Никиты
+LOCATION:Ryabina House\, ул. Рябиновка\, 1\, д. Филипповское\,
+  Московская область
+END:VEVENT
+END:VCALENDAR
